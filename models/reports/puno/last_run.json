@@ -1,44 +1,44 @@
 {
   "city": "Puno",
-  "promoted": false,
-  "reason": "Rejected: challenger F1 macro 0.6901 vs champion 0.6864 (delta +0.0037 < required +0.0050).",
-  "version": "5",
-  "challenger_f1_macro": 0.6900518265705979,
-  "champion_f1_macro": 0.6863558840250142,
-  "baseline_f1_macro": 0.4838619141173169,
+  "promoted": true,
+  "reason": "Promoted: challenger F1 macro 0.8665 vs champion 0.6898 (delta +0.1767 >= required +0.0050).",
+  "version": "6",
+  "challenger_f1_macro": 0.866497359856412,
+  "champion_f1_macro": 0.6898346435348333,
+  "baseline_f1_macro": 0.7074625518859412,
   "min_delta": 0.005,
   "n_trials": 30,
   "seed": 42,
   "data_source": "open-meteo",
-  "mlflow_run_id": "97fb974ac3d34fb18c4ac58bbd63fb74",
+  "mlflow_run_id": "aacbf876b6c74364ab06535fb40058f8",
   "baseline": {
-    "accuracy": 0.9374660141381186,
-    "f1_macro": 0.4838619141173169,
+    "accuracy": 0.9643418982695333,
+    "f1_macro": 0.7074625518859412,
     "f1_per_class": {
-      "Good": 0.9677238282346338,
-      "Moderate": 0.0,
+      "Good": 0.981591770438549,
+      "Moderate": 0.43333333333333335,
       "Unhealthy for Sensitive Groups": 0.0,
       "Unhealthy": 0.0,
       "Very Unhealthy": 0.0
     },
     "support": {
-      "Good": 1724,
-      "Moderate": 115,
+      "Good": 1814,
+      "Moderate": 93,
       "Unhealthy for Sensitive Groups": 0,
       "Unhealthy": 0,
       "Very Unhealthy": 0
     },
     "confusion_matrix": [
       [
-        1724,
-        0,
+        1813,
+        1,
         0,
         0,
         0
       ],
       [
-        115,
-        0,
+        67,
+        26,
         0,
         0,
         0
@@ -67,33 +67,33 @@
     ]
   },
   "challenger": {
-    "accuracy": 0.9477977161500816,
-    "f1_macro": 0.6900518265705979,
+    "accuracy": 0.9753539590980598,
+    "f1_macro": 0.866497359856412,
     "f1_per_class": {
-      "Good": 0.9726962457337884,
-      "Moderate": 0.4074074074074074,
+      "Good": 0.9870487737668779,
+      "Moderate": 0.745945945945946,
       "Unhealthy for Sensitive Groups": 0.0,
       "Unhealthy": 0.0,
       "Very Unhealthy": 0.0
     },
     "support": {
-      "Good": 1724,
-      "Moderate": 115,
+      "Good": 1814,
+      "Moderate": 93,
       "Unhealthy for Sensitive Groups": 0,
       "Unhealthy": 0,
       "Very Unhealthy": 0
     },
     "confusion_matrix": [
       [
-        1710,
-        14,
+        1791,
+        23,
         0,
         0,
         0
       ],
       [
-        82,
-        33,
+        24,
+        69,
         0,
         0,
         0
@@ -122,33 +122,33 @@
     ]
   },
   "champion": {
-    "accuracy": 0.9477977161500816,
-    "f1_macro": 0.6863558840250142,
+    "accuracy": 0.9606712113266911,
+    "f1_macro": 0.6898346435348333,
     "f1_per_class": {
-      "Good": 0.9727117680500285,
+      "Good": 0.9796692870696666,
       "Moderate": 0.4,
       "Unhealthy for Sensitive Groups": 0.0,
       "Unhealthy": 0.0,
       "Very Unhealthy": 0.0
     },
     "support": {
-      "Good": 1724,
-      "Moderate": 115,
+      "Good": 1814,
+      "Moderate": 93,
       "Unhealthy for Sensitive Groups": 0,
       "Unhealthy": 0,
       "Very Unhealthy": 0
     },
     "confusion_matrix": [
       [
-        1711,
-        13,
+        1807,
+        7,
         0,
         0,
         0
       ],
       [
-        83,
-        32,
+        68,
+        25,
         0,
         0,
         0
