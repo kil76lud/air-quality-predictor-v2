@@ -1,21 +1,21 @@
 {
   "model_name": "aqi-xgboost-champion",
-  "version": "6",
+  "version": "7",
   "alias": "champion",
-  "trained_at": "2026-11-23T17:42:37.623523+00:00",
+  "trained_at": "2026-11-30T18:45:06.591179+00:00",
   "metrics": {
-    "accuracy": 0.9543786051389617,
-    "f1_macro": 0.8283746753105692,
+    "accuracy": 0.9664948453608248,
+    "f1_macro": 0.8664985458822583,
     "f1_per_class": {
-      "Good": 0.6813186813186813,
-      "Moderate": 0.9754306693024569,
+      "Good": 0.7509578544061303,
+      "Moderate": 0.9820392373583863,
       "Unhealthy for Sensitive Groups": 0.0,
       "Unhealthy": 0.0,
       "Very Unhealthy": 0.0
     },
     "support": {
       "Good": 114,
-      "Moderate": 1793,
+      "Moderate": 1826,
       "Unhealthy for Sensitive Groups": 0,
       "Unhealthy": 0,
       "Very Unhealthy": 0
@@ -31,13 +31,13 @@
   ],
   "data_range": {
     "start": "2025-10-21T00:00:00-05:00",
-    "end": "2026-11-23T12:00:00-05:00"
+    "end": "2026-11-30T13:00:00-05:00"
   },
   "test_range": {
-    "start": "2026-09-04T20:00:00-05:00",
-    "end": "2026-11-23T06:00:00-05:00"
+    "start": "2026-09-10T12:00:00-05:00",
+    "end": "2026-11-30T07:00:00-05:00"
   },
-  "n_rows": 9565,
+  "n_rows": 9734,
   "feature_names": [
     "pm2_5",
     "pm10",
@@ -93,17 +93,17 @@
     "Moderate"
   ],
   "params": {
-    "n_estimators": 200,
-    "max_depth": 9,
-    "learning_rate": 0.14518497439122724,
-    "subsample": 0.8394633936788146,
-    "colsample_bytree": 0.5780093202212182,
-    "min_child_weight": 2,
-    "reg_lambda": 0.014936568554617643,
-    "gamma": 1.7323522915498704
+    "n_estimators": 400,
+    "max_depth": 4,
+    "learning_rate": 0.22983470091094804,
+    "subsample": 0.6979703630033703,
+    "colsample_bytree": 0.7233868647082242,
+    "min_child_weight": 4,
+    "reg_lambda": 0.015025399484753878,
+    "gamma": 1.8262822121383124
   },
   "seed": 42,
-  "mlflow_run_id": "195c73e3669e419aa6305fd6e0daf41e",
+  "mlflow_run_id": "3d6f5f4209434e5d80e16b7f1097dbef",
   "data_source": "open-meteo",
   "city": "Lima"
 }
