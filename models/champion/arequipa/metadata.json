@@ -1,22 +1,22 @@
 {
   "model_name": "aqi-xgboost-champion",
-  "version": "3",
+  "version": "8",
   "alias": "champion",
-  "trained_at": "2026-11-02T15:08:53.940047+00:00",
+  "trained_at": "2026-12-07T18:52:11.932245+00:00",
   "metrics": {
-    "accuracy": 0.9595567867036011,
-    "f1_macro": 0.8298157311149256,
+    "accuracy": 0.952887537993921,
+    "f1_macro": 0.5418657423534151,
     "f1_per_class": {
       "Good": 0.0,
-      "Moderate": 0.9784087548062703,
-      "Unhealthy for Sensitive Groups": 0.6812227074235808,
+      "Moderate": 0.9748035762665944,
+      "Unhealthy for Sensitive Groups": 0.6507936507936508,
       "Unhealthy": 0.0,
       "Very Unhealthy": 0.0
     },
     "support": {
-      "Good": 0,
-      "Moderate": 1706,
-      "Unhealthy for Sensitive Groups": 99,
+      "Good": 4,
+      "Moderate": 1874,
+      "Unhealthy for Sensitive Groups": 96,
       "Unhealthy": 0,
       "Very Unhealthy": 0
     }
@@ -31,13 +31,13 @@
   ],
   "data_range": {
     "start": "2025-10-21T00:00:00-05:00",
-    "end": "2026-11-02T10:00:00-05:00"
+    "end": "2026-12-07T13:00:00-05:00"
   },
   "test_range": {
-    "start": "2026-08-19T00:00:00-05:00",
-    "end": "2026-11-02T04:00:00-05:00"
+    "start": "2026-09-16T02:00:00-05:00",
+    "end": "2026-12-07T07:00:00-05:00"
   },
-  "n_rows": 9059,
+  "n_rows": 9902,
   "feature_names": [
     "pm2_5",
     "pm10",
@@ -94,17 +94,17 @@
     "Unhealthy for Sensitive Groups"
   ],
   "params": {
-    "n_estimators": 350,
+    "n_estimators": 400,
     "max_depth": 3,
-    "learning_rate": 0.06403808659040842,
-    "subsample": 0.6669833808117693,
-    "colsample_bytree": 0.6061882665609473,
-    "min_child_weight": 5,
-    "reg_lambda": 5.203385695131581,
-    "gamma": 1.141145264427831
+    "learning_rate": 0.05312424214013317,
+    "subsample": 0.6965645209738722,
+    "colsample_bytree": 0.7301271989809315,
+    "min_child_weight": 4,
+    "reg_lambda": 7.168761027995948,
+    "gamma": 0.930497923567643
   },
   "seed": 42,
-  "mlflow_run_id": "e7e5a0d814ff43468ac1c80f9bc1e5aa",
+  "mlflow_run_id": "20ae45f1456747c98d845b74bfbe6efe",
   "data_source": "open-meteo",
   "city": "Arequipa"
 }
